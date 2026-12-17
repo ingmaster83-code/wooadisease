@@ -460,7 +460,7 @@ def page_about():
 <h2 class="group-title">📚 출처</h2><p class="lead">건강보험심사평가원 ‘상병 마스터’(공공데이터포털 15067467, 질병코드·한글명·영문명·법정감염병 구분·성별/연령 제한), ‘병원급이상 진료과목별 상병 통계’(15055567)와 ‘의원급 표시과목별 상병 통계’(15055564, {SY}년), ‘암 상병 진료비 통계’(15072788, {D['cancerYear']}년), 국민건강보험공단 ‘질병소분류별 다빈도 상병 급여현황’(3034285), ‘65세이상 노인 질병소분류별 다빈도 상병 급여현황’(15011868), ‘시군구별 다빈도 상병 급여현황’(15103872, {RY0}~{RY}년 중 {RY}년 사용)을 반영했습니다.</p>
 <h2 class="group-title">🧮 계산 방법</h2><p class="lead">1인당 진료비는 총 진료비(요양급여비용)를 환자수(진료실인원)로 나눈 값입니다. 진료과별 환자수는 진료과마다 따로 집계되어 한 사람이 여러 과에서 진료받으면 중복됩니다. 시군구 통계는 가입자 주민등록지 기준이며 질병 대분류별 진료실인원이라 대분류 합계는 실제 환자 수보다 큽니다.</p>
 <h2 class="group-title">⚠️ 한계</h2><p class="lead">건강보험 청구(주상병) 기준이라 최종 확진 질환과 다를 수 있고 비급여·미청구 진료는 포함되지 않습니다. 이 사이트는 의학적 진단이나 치료 조언을 제공하지 않으며 증상이 있으면 의료기관에서 진료받아야 합니다. 질병코드의 부여는 의료진이 합니다.</p>
-<h2 class="group-title">📬 문의·정정</h2><p class="lead">오류 제보는 <a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a> 으로 보내 주세요.</p>
+<h2 class="group-title">📬 문의·정정</h2><p class="lead">오류 제보는 <a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a> 으로 보내 주세요.</p>
 """
     write("/about/", layout("/about/", "데이터 설명 — 출처와 한계", "우아질병 데이터 출처(건강보험심사평가원·국민건강보험공단 공공데이터)와 계산 방법, 한계.", body, None, [("홈", "/"), ("데이터 설명", "/about/")]), "0.5")
 def page_privacy():
@@ -469,7 +469,7 @@ def page_privacy():
 <p class="lead">우아질병(wooadisease.wooahouse.com, 이하 “서비스”)은 회원가입·로그인을 요구하지 않으며 이용자의 개인정보를 직접 수집하지 않습니다.</p>
 <h3>자동 수집 정보</h3><p class="lead">서비스 개선을 위해 Google Analytics로 방문자 수·페이지뷰 등 익명 통계를 수집하며, Google AdSense와 쿠팡 파트너스는 맞춤 광고를 위해 쿠키를 사용할 수 있습니다. 쿠키는 브라우저 설정에서 비활성화할 수 있습니다. (<a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/ads">Google 광고 정책</a>)</p>
 <h3>쿠팡 파트너스</h3><p class="lead">일부 페이지에는 쿠팡 파트너스 활동의 일환으로 광고가 포함되어 있으며 이에 따른 수수료를 제공받을 수 있습니다.</p>
-<h3>문의</h3><p class="lead"><a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a></p>
+<h3>문의</h3><p class="lead"><a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a></p>
 <p class="note">최종 수정일: 2026년 10월 26일</p>
 """
     write("/privacy/", layout("/privacy/", "개인정보처리방침", "우아질병 개인정보처리방침", body, None, [("홈", "/"), ("개인정보처리방침", "/privacy/")]), sitemap=False)
